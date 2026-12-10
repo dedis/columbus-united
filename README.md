@@ -1,4 +1,10 @@
-# columbus-united
+# Archived
+
+The development of the Columbus project was frozen, as it was designed for a blockchain which is now deprecated.
+
+➡️ Check out the [dedis](https://github.com/dedis/) organization for our latest research, and [dedis-students](http://github.com/dedis-students) for the latest student projects.
+
+---
 
 <div align="center">
     <img src="assets/logo-color-small.png">
@@ -34,8 +40,6 @@ webpack, and using the d3 and rxjs librairies.
 2) Install dependencies with `npm install`
 3) Bundle the app with `npm run bundle`
 4) You are ready to go, open `index.html`
-
-[Play with it](https://wookiee.ch/columbus/)
 
 # Features
 
